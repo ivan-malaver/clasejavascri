@@ -1,0 +1,12 @@
+let persona = {
+    nombre: "Carlos",
+    edad: 30,
+    profesion: "Desarrollador",
+    saludar: function() {
+        return "Hola, soy " + this.nombre;
+    }
+};
+
+console.log("Nombre:", persona.nombre);
+console.log("Edad:", persona["edad"]);
+console.log(persona.saludar());
